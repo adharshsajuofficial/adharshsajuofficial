@@ -1,0 +1,90 @@
+{
+  "username": "adharshsajuofficial",
+  "name": "ADHARSH",
+  "role": "Aspiring Forward Deployed Engineer building impactful solutions to real-world problems",
+  "location": "Kodungallur, India",
+  "photo": "avatar.jpg.png",
+  "about": [
+    {
+      "message": "Building now: AgentSpend — an economic decision engine that lets autonomous AI agents evaluate, pay for, and verify external services — alongside full-stack AI and IoT prototypes like Smart Room Bluetooth Attendance (ESP32 + Next.js 16 + Supabase).",
+      "date": null
+    },
+    {
+      "message": "Learning: UI design and how to craft visually compelling web interfaces that capture and hold user attention, alongside agentic AI systems, Django 5, FastAPI, Next.js 16, Supabase PostgreSQL, and local LLM workflows with Ollama.",
+      "date": null
+    },
+    {
+      "message": "Recently shipped: ProofBill (a Django 5 + React 18 subscription billing and revenue-leakage prevention engine with 43/43 passing tests) and MaintainerShield (a 100% local Ollama-powered PR triage assistant with 39 passing tests).",
+      "date": null
+    },
+    {
+      "message": "Started: 2025.",
+      "date": "2025"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "React", "icon": "react" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Django", "icon": "django" },
+    { "name": "Supabase", "icon": "supabase" },
+    { "name": "HuggingFace", "icon": "huggingface" },
+    { "name": "PyTorch", "icon": "pytorch" },
+    { "name": "Ollama", "icon": "ollama" },
+    { "name": "Figma", "icon": "figma" },
+    { "name": "Flutter", "icon": "flutter" },
+    { "name": "ESP32", "icon": null }
+  ],
+  "projects": [
+    {
+      "name": "AgentSpend",
+      "repo": "https://github.com/adharshsajuofficial/AgentSpend",
+      "description": "An intelligent economic decision engine that enables autonomous AI agents to evaluate, select, pay for, and verify external services intelligently.",
+      "language": "TypeScript",
+      "tags": ["AI Agents", "TypeScript", "FinTech"]
+    },
+    {
+      "name": "ProofBill",
+      "repo": "https://github.com/adharshsajuofficial/ProofBill",
+      "description": "Subscription management and revenue-leakage prevention engine (Django 5 + React 18/Vite) with an active immune system that detects unbilled cycles, orphaned subscriptions, missing tax rates, and duplicate invoices, plus one-click autonomous remediation into compliant invoices. 43/43 tests passing.",
+      "language": "Python",
+      "tags": ["Django", "FinTech", "SaaS"]
+    },
+    {
+      "name": "MaintainerShield",
+      "repo": "https://github.com/adharshsajuofficial/MaintainerShield",
+      "description": "100% local, privacy-first open-source assistant powered by Ollama that protects maintainers from low-effort and spam PRs with instant visual PR maps, sanity checks, prompt-injection resistance, and beginner-friendly draft replies via CLI. 39 tests passing.",
+      "language": "Python",
+      "tags": ["Local AI", "DevTools", "Security"]
+    },
+    {
+      "name": "OpenEnv RL Environment (System Diagnostics)",
+      "repo": "https://github.com/adharshsajuofficial/openenv_rl_environment",
+      "description": "An HTTP-served reinforcement learning and LLM evaluation environment simulating real-world system diagnostic tasks (disk cleanup, Nginx recovery, rogue process termination) with automated graders and a DQN trainer.",
+      "language": "Python",
+      "tags": ["Reinforcement Learning", "LLM Agents", "PyTorch"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "href": "https://github.com/adharshsajuofficial/",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/adharsh-t-s-46521a383/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "href": "mailto:reach.adharshts@gmail.com",
+      "icon": null
+    }
+  ]
+}
