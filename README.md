@@ -4,7 +4,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg">
-  <img alt="ADHARSH — Aspiring Forward Deployed Engineer building impactful solutions to real-world problems (Kodungallur, India)" src="profile/cards/header-light.svg" width="100%">
+  <img alt="Adharsh — Aspiring Forward Deployed Engineer building impactful solutions to real-world problems (Kodungallur, India)" src="profile/cards/header-light.svg" width="100%">
 </picture>
 </p>
 
@@ -12,7 +12,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg">
-  <img alt="About ADHARSH as a git log" src="profile/cards/about-light.svg" width="100%">
+  <img alt="About Adharsh as a git log" src="profile/cards/about-light.svg" width="100%">
 </picture>
 </p>
 
@@ -92,21 +92,21 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-github-light.svg">
-  <img alt="GitHub — ADHARSH" src="profile/cards/link-github-light.svg" width="23%">
+  <img alt="GitHub — Adharsh" src="profile/cards/link-github-light.svg" width="23%">
 </picture>
 </a>
 <a href="https://www.linkedin.com/in/adharsh-t-s-46521a383/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-linkedin-light.svg">
-  <img alt="LinkedIn — ADHARSH" src="profile/cards/link-linkedin-light.svg" width="23%">
+  <img alt="LinkedIn — Adharsh" src="profile/cards/link-linkedin-light.svg" width="23%">
 </picture>
 </a>
 <a href="mailto:reach.adharshts@gmail.com">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-email-light.svg">
-  <img alt="Email — ADHARSH" src="profile/cards/link-email-light.svg" width="23%">
+  <img alt="Email — Adharsh" src="profile/cards/link-email-light.svg" width="23%">
 </picture>
 </a>
 </p>
